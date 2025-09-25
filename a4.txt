@@ -1,3 +1,7 @@
 hii
 ====
+<<<<<<< HEAD
 done in master
+=======
+modified in feature-1a
+>>>>>>> feature-1a
