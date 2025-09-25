@@ -1,5 +1,5 @@
 hii
-<<<<<<< HEAD
+<<<<<< HEAD
 ===
 done in master
 =======
