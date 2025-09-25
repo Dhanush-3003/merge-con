@@ -1,7 +1,12 @@
 hii
+<<<<<< HEAD
 <<<<<<< HEAD
 done in mastaer
 =======
 ====
 modified in feature-1"
 >>>>>>> feature-1
+=======
+===
+modified in feature2
+>>>>>>> feature-2
